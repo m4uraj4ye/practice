@@ -1,0 +1,1 @@
+This is my read me, I have just learned about the various stages of git, I didn't realise you needed to add before committing, hence why I have had so much trouble with it lol. This course has taught me a lot, if you're reading this - hopefully - it means that I have successfully added and pushed a file to github!
